@@ -16,5 +16,14 @@ A local Retrieval-Augmented Generation (RAG) chatbot application built using **S
 ## Prerequisites & Installation
 
 1. Make sure you have **Python** and **Ollama** installed locally with the `gemma2:2b` model pulled:
-   ```bash
+   bash
    ollama pull gemma2:2b
+
+2. Install the required Python packages:
+pip install -r requirements.txt
+[cite: 4]
+
+3. How to Run
+Launch the Streamlit app by running:
+streamlit run app.py
+[cite: 1, 4, 5]
