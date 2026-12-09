@@ -1,0 +1,8 @@
+msg = input("Enter message: ")
+count = 0
+
+for i in msg:
+    if not (i.isalpha() or i.isdigit()):
+        count += 1
+
+print(count)
